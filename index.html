@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valyuta Dəyişdir</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/bank_logo.svg" alt="Bank Logo">
+        </div>
+        <nav>
+            <a class="nav_active" href="#">BANK</a>
+            <a href="#">BİZNES</a>
+            <a href="#">FƏRDİ</a>
+            <a href="#">KART</a>
+            <a href="#">ONLİNE</a>
+            <a href="#">MÜRACİƏT</a>
+            <a href="#">HAQQIMIZDA</a>
+        </nav>
+        <button class="login-btn">LOGİN</button>
+    </header>
+
+    <main>
+        <h1>Valyuta dəyişdir</h1>
+        <div class="converter-container">
+            <div class="column">
+                <label>Daxil et/Dəyiş</label>
+                <div class="currency-selector" id="left-currencies">
+                    <button class="active" data-cur="RUB">RUB</button>
+                    <button class="whatsinthebox" data-cur="USD">USD</button>
+                    <button class="whatsinthebox" data-cur="EUR">EUR</button>
+                    <button class="whatsinthebox" data-cur="GBP">GBP</button>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="left-input" value="1">
+                    <div class="rate-info" id="left-rate-info"></div>
+                </div>
+            </div>
+
+            <div class="column">
+                <label>Daxil et/Dəyiş</label>
+                <div class="currency-selector" id="right-currencies">
+                    <button class="whatsinthebox" data-cur="RUB">RUB</button>
+                    <button class="active" data-cur="USD">USD</button>
+                    <button class="whatsinthebox" data-cur="EUR">EUR</button>
+                    <button class="whatsinthebox" data-cur="GBP">GBP</button>
+                </div>
+                <div class="input-box">
+                    <input type="text" id="right-input">
+                    <div class="rate-info" id="right-rate-info"></div>
+                </div>
+            </div>
+
+            <div class="column">
+                <label>Hansı bank?</label>
+                <div class="currency-selector" id="bank-selector">
+                    <button data-bank="ABC">ABC</button>
+                    <button class="active" data-bank="NEW">NEW</button>
+                    <button data-bank="AME">AME</button>
+                    <button data-bank="RED">RED</button>
+                </div>
+                <div class="bank-box buy-box">
+                    <div class="box-label">
+                        <img src="images/Buy.svg" alt="Buy">
+                    </div>
+                    <div class="box-value" id="buy-value">0.00</div>
+                </div>
+                <div class="bank-box sell-box">
+                    <div class="box-label">
+                        <img src="images/Sell.svg" alt="Sell">
+                    </div>
+                    <div class="box-value" id="sell-value">0.00</div>
+                </div>
+            </div>
+        </div>
+        <div id="error-message" class="error-message"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

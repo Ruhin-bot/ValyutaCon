@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+}
+
+.logo img {
+    height: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #888;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    color: #000;
+}
+
+.login-btn {
+    padding: 10px 25px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 4px;
+    color: #333;
+}
+
+main {
+    padding: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    font-weight: 700;
+    color: #000;
+}
+
+.converter-container {
+    display: flex;
+    gap: 30px;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #888;
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.currency-selector {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    background: #fff;
+}
+
+.currency-selector button {
+    flex: 1;
+    padding: 15px 0;
+    border: none;
+    background: transparent;
+    color: #888;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    border-right: 1px solid #ddd;
+    transition: 0.2s;
+}
+
+.currency-selector button:last-child {
+    border-right: none;
+}
+
+.currency-selector button.active {
+    background-color: #8A2BE2;
+    color: #fff;
+}
+
+.input-box {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 4px;
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.input-box input {
+    border: none;
+    font-size: 36px;
+    font-weight: 700;
+    width: 100%;
+    outline: none;
+    color: #000;
+    background: transparent;
+}
+
+.rate-info {
+    color: #aaa;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.bank-box {
+    border: 1px solid #ddd;
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    height: 110px;
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.box-label {
+    width: 110px; 
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.box-label img {
+    width: 100%;
+    max-width: 90px;
+    display: block;
+    position: absolute;
+    left: -1px;
+}
+
+.box-value {
+    padding-left: 30px;
+    font-size: 46px;
+    font-weight: 700;
+    color: #000;
+}
+
+.error-message {
+    color: #d9534f;
+    margin-top: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+}
+
+
+.whatsinthebox {
+    font-weight: normal;
+}
+
+
+
+.nav_active{
+    font-weight: bold;
+    color: black;
+}
